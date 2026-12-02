@@ -1,0 +1,43 @@
+collector-name: '&bPersonal Chunk Collector'
+collection:
+  block-items: true
+  block-exp: true
+  mob-items: true
+  mob-exp: true
+  fishing-items: true
+  fishing-exp: true
+storage-capacity-per-level: 1024
+titles:
+  main: '&8Personal Chunk Collector'
+  storage: '&8Collector Storage'
+  exp: '&8Collector Experience'
+  upgrades: '&8Collector Upgrades'
+  settings: '&8Collector Settings'
+  filter: '&8Collector Filter'
+hologram:
+  enabled: true
+  lines:
+    - '&8&m------------------------'
+    - '&b&l✦ PERSONAL CHUNK COLLECTOR ✦'
+    - '&7Pemilik: &f{owner}'
+    - '&7Radius aktif: &b{radius}x{radius} chunk'
+    - '&7Status: &a● Aktif'
+    - '&8&m------------------------'
+upgrades:
+  # The next level costs base-cost multiplied by the current stat level.
+  base-cost: 256
+  storage:
+    material: DIAMOND
+    max-level: 4
+  radius:
+    material: DIAMOND
+    max-level: 5
+  exp:
+    material: DIAMOND
+    max-level: 5
+  filter:
+    material: DIAMOND
+    max-level: 2
+exp-capacity-per-level: 1000
+# Optional upgrades.<stat>.base-cost overrides the global base cost.
+# Maximum storage: 4096 items; EXP: 5000 points; radius: 5; filter: 18 slots.

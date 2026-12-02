@@ -1,0 +1,12 @@
+name: PersonalChunkCollector
+version: 1.0.0
+main: com.kodari.pcc.PersonalChunkCollector
+api-version: '26.1.2'
+commands:
+  pcc:
+    description: Manage personal chunk collectors
+    usage: /pcc give <player> [amount] | /pcc reload
+    permission: pcc.admin
+permissions:
+  pcc.admin:
+    default: op
